@@ -1,0 +1,23 @@
+{
+ "shopId": "SHOP_ID",
+ "products": [
+  {
+   "sellerSku": "NL-2787",
+   "name": "Chelated Zinc Food Supplement, 100 Tablets",
+   "description": "<p>Chelated Zinc is a mineral food supplement that provides zinc bound to the amino acid methionine. Zinc is an essential mineral that the body needs in small amounts from food. These tablets are a simple way to add zinc to your daily nutrition, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Zinc, 15mg per tablet (30mg in the daily 2 tablets)</li><li>Methionine, the amino acid that the zinc is bound to</li></ul><h3>How to use</h3><p>Take 2 tablets daily with a meal.</p><h3>Good to know</h3><p>\"Chelated\" means the mineral is bound to an amino acid. If you already take another supplement with zinc, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>15mg zinc per tablet</li><li>Zinc in amino acid chelated form</li><li>Chelated with methionine</li><li>Simple tablet for your daily routine</li><li>100 tablets per pack, 50 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1019005,
+   "weightKg": 0.15,
+   "price": 33500,
+   "stock": 13,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2787.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2787.standard.2.jpg"
+   ],
+   "variation": "100 Tablets",
+   "attributes": {
+    "package_content": "1 x Chelated Zinc, 100 Tablets"
+   }
+  }
+ ]
+}

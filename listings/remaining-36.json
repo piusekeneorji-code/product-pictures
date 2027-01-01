@@ -1,0 +1,653 @@
+{
+ "shopId": "SHOP_ID",
+ "products": [
+  {
+   "sellerSku": "NL-2130",
+   "name": "Tre-en-en Grain Concentrates Food Supplement, 120 Capsules",
+   "description": "<p>Tre-en-en is a whole-food supplement made from wheat, rice and soya extracts, packed in easy-to-take capsules. Modern milling strips lipids and sterols out of everyday grains. This supplement adds these plant nutrients to your daily nutrition, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Rice bran oil 300mg, soya bean oil 225mg and wheat germ oil 150mg per capsule</li><li>Plant sterols, including beta-sitosterol, stigmasterol and campesterol</li><li>Gamma-oryzanol and octacosanol</li><li>Gelatine capsule</li></ul><h3>How to use</h3><p>Take 1 to 3 capsules daily with meals.</p><h3>Good to know</h3><p>Contains wheat and soya. The capsule is made with gelatine, so it is not suitable for vegetarians. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Made with wheat, rice and soya extracts</li><li>Provides plant lipids and sterols</li><li>Cold-pressed and cold-processed</li><li>675mg grain concentrate blend per capsule</li><li>120 capsules per pack</li></ul>",
+   "categoryCode": 1019294,
+   "weightKg": 0.2,
+   "price": 51450,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2130.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2130.standard.2.jpg"
+   ],
+   "variation": "120 Capsules",
+   "attributes": {
+    "package_content": "1 x Tre-en-en Grain Concentrates, 120 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2564",
+   "name": "Carotenoid Complex Food Supplement, 30 Capsules",
+   "description": "<p>Carotenoid Complex is a food supplement made with fruit and vegetable concentrates and pure olive oil. Carotenoids are the natural red, yellow and orange colours in fruits and vegetables. Each capsule brings several of them together, to add to your daily nutrition alongside balanced meals.</p><h3>What is inside</h3><ul><li>Extracts of red bell pepper, carrot, tomato, spinach and marigold</li><li>Concentrates of strawberry, apricot and peach</li><li>Pure olive oil</li><li>Beta-carotene 1,300 mcg, alpha-carotene 550 mcg, lycopene 400 mcg, and lutein with zeaxanthin 137 mcg per capsule</li></ul><h3>How to use</h3><p>Take 1 to 3 capsules daily.</p><h3>Good to know</h3><p>Contains beta-carotene. If you smoke, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Made with fruit and vegetable concentrates</li><li>Several carotenoids in every capsule</li><li>1,300 mcg beta-carotene per capsule</li><li>Blended with pure olive oil</li><li>30 capsules per pack</li></ul>",
+   "categoryCode": 1019100,
+   "weightKg": 0.1,
+   "price": 29850,
+   "stock": 15,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2564.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2564.standard.2.jpg"
+   ],
+   "variation": "30 Capsules",
+   "attributes": {
+    "package_content": "1 x Carotenoid Complex, 30 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2722",
+   "name": "Chelated Cal-Mag with Vitamin D Food Supplement, 90 Tablets",
+   "description": "<p>Chelated Cal-Mag is a food supplement that provides calcium, magnesium and vitamin D together in one tablet. It brings two essential minerals and a vitamin into one pack, so there is less to buy and less to remember. Take it as part of your daily routine, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Calcium, 100mg per tablet</li><li>Magnesium, 50mg per tablet</li><li>Vitamin D3, 170 IU per tablet</li><li>Glycine, the amino acid that the minerals are bound to</li></ul><h3>How to use</h3><p>Take 1 tablet, 3 times daily with a meal.</p><h3>Good to know</h3><p>If you already take another supplement with calcium, magnesium or vitamin D, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Calcium and magnesium in a 2:1 ratio</li><li>With vitamin D3</li><li>Chelated with the amino acid glycine</li><li>100mg calcium and 50mg magnesium per tablet</li><li>90 tablets per pack, 30 days at 3 tablets a day</li></ul>",
+   "categoryCode": 1018761,
+   "weightKg": 0.15,
+   "price": 25400,
+   "stock": 10,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2722.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2722.standard.2.jpg"
+   ],
+   "variation": "90 Tablets",
+   "attributes": {
+    "package_content": "1 x Chelated Cal-Mag with Vitamin D, 90 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2857",
+   "name": "Garlic Allium Complex Food Supplement, 60 Tablets",
+   "description": "<p>Garlic Allium Complex is a food supplement made with garlic, onion, chive and leek in a coated tablet. These four vegetables belong to the same plant family, called Allium. The tablets are an easy way to add them to your daily routine without peeling, chopping or chewing raw garlic.</p><h3>What is inside</h3><ul><li>Whole-food garlic concentrate, with onion, leek and chive</li><li>2,100 mcg of active allicin per tablet</li><li>S-allyl cysteine, with garlic and onion oleoresins</li><li>Equivalent to 900mg fresh garlic and 450mg fresh onion per tablet</li></ul><h3>How to use</h3><p>Take 2 tablets daily.</p><h3>Good to know</h3><p>Do not chew the tablets, so that your breath stays fresh. If you take blood thinners or are due for surgery, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Made with garlic, onion, chive and leek</li><li>4,200 mcg active allicin per daily dose</li><li>Enteric-coated tablets</li><li>Swallow whole for fresher breath</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1018483,
+   "weightKg": 0.1,
+   "price": 35200,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2857.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2857.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Garlic Allium Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2551",
+   "name": "Vitamin C Sustained Release 500mg Supplement, 100 Tablets",
+   "description": "<p>Vitamin C Sustained Release is a food supplement that provides 500mg of vitamin C in one daily tablet. The tablet releases its vitamin C gradually. The body does not store vitamin C, so it has to come from what you eat and drink each day. This is a simple addition alongside balanced meals.</p><h3>What is inside</h3><ul><li>Vitamin C, 500mg per tablet</li><li>Acerola cherry 15mg and rose hips 10mg</li><li>Lemon bioflavonoids, rutin and hesperidin complex, 10mg each</li></ul><h3>How to use</h3><p>Take 1 tablet daily with a meal.</p><h3>Good to know</h3><p>Swallow the tablet whole so that it can release gradually. If you already take another vitamin C supplement, count both towards your daily amount. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>500mg vitamin C per tablet</li><li>Sustained release tablet</li><li>With bioflavonoids, rose hips and acerola cherry</li><li>Just one tablet a day</li><li>100 tablets per pack, 100 days at 1 tablet a day</li></ul>",
+   "categoryCode": 1019673,
+   "weightKg": 0.15,
+   "price": 40250,
+   "stock": 13,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2551.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2551.standard.2.jpg"
+   ],
+   "variation": "100 Tablets",
+   "attributes": {
+    "package_content": "1 x Vitamin C Sustained Release 500mg, 100 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2595",
+   "name": "Pro Vitality+ Daily Nutrition Food Supplement, 30 Sachets",
+   "description": "<p>Pro Vitality+ is a food supplement that packs several daily supplements into one ready-to-take sachet. Each sachet combines grain concentrates, carotenoids, omega-3 from fish, and vitamins and minerals. There is nothing to count out and no row of bottles to open.</p><h3>What is inside</h3><ul><li>Tre-en-en grain concentrates, 675mg, from wheat, rice and soya</li><li>Carotenoid Complex from fruits and vegetables</li><li>Omega-3 Plus fish oil</li><li>Vitamins and minerals, including iron 6mg, zinc 12mg and vitamin C 60mg</li><li>Plant and malt enzymes</li></ul><h3>How to use</h3><p>Take 1 sachet daily with a meal.</p><h3>Good to know</h3><p>Contains fish (anchovy, mackerel, salmon, sardine, tuna), soya and wheat. Contains gelatine. Contains iron, so keep the pack well away from children. Contains vitamin A, so speak to a doctor before use if you are pregnant. If you take blood thinners, speak to a doctor before use. Store the sachets in a cool, dry place below 25°C, protected from light, and open each one only when you are ready to take it.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>One ready-packed sachet a day</li><li>With Tre-en-en grain concentrates</li><li>With Carotenoid Complex and Omega-3 Plus fish oil</li><li>Contains vitamins, minerals and iron</li><li>30 sachets per pack, 30 days at 1 sachet a day</li></ul>",
+   "categoryCode": 1019053,
+   "weightKg": 0.5,
+   "price": 94050,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2595.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2595.standard.2.jpg"
+   ],
+   "variation": "30 Sachets",
+   "attributes": {
+    "package_content": "1 x Pro Vitality+ Daily Nutrition, 30 Sachets"
+   }
+  },
+  {
+   "sellerSku": "NL-2670N",
+   "name": "Smart 8 Plus Omega-3 Fish Oil Supplement, 60 Capsules",
+   "description": "<p>Smart 8 Plus is an omega-3 food supplement made with fish oil, in small, soft capsules. It provides all eight omega-3 fatty acids, including EPA and DHA. It is a handy option when fish is not on the menu every day, and it fits easily alongside balanced meals.</p><h3>What is inside</h3><ul><li>Total omega-3 fatty acids, 178mg per capsule</li><li>EPA 76.5mg, DHA 80mg and DPA 8.4mg per capsule</li><li>Omega-3 concentrate from anchovy, mackerel, sardine and tuna, plus salmon oil</li><li>Soft gelatine capsule</li></ul><h3>How to use</h3><p>Take 2 capsules daily with meals.</p><h3>Good to know</h3><p>Contains fish (anchovy, mackerel, salmon, sardine, tuna). The capsule is made with gelatine, so it is not suitable for vegetarians. If you take blood thinners, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>All eight omega-3 fatty acids</li><li>153mg EPA and 160mg DHA per 2 capsules</li><li>Made with fish oil concentrate and salmon oil</li><li>Small, easy-to-swallow capsules</li><li>60 capsules per pack, 30 days at 2 capsules a day</li></ul>",
+   "categoryCode": 1019362,
+   "weightKg": 0.1,
+   "price": 27900,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2670N.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2670N.standard.2.jpg"
+   ],
+   "variation": "60 Capsules",
+   "attributes": {
+    "package_content": "1 x Smart 8 Plus Omega-3 Fish Oil, 60 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2556",
+   "name": "Formula IV Plus Multi-Nutrient Food Supplement, 30 Sachets",
+   "description": "<p>Formula IV Plus is a multi-nutrient food supplement in single daily sachets. It goes further than a basic multivitamin by combining vitamins and minerals with Tre-en-en grain concentrates and a malt enzyme. One sachet a day is all there is to remember, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Tre-en-en grain concentrates, with 675mg of wheat, rice and soya extracts</li><li>Vitamins, including vitamin C 150mg, vitamin D 200 IU and B vitamins</li><li>Minerals, including zinc 15mg, selenium 40 mcg and iodine 100 mcg</li><li>Malt diastase enzyme, rose hips, lecithin and yeast</li></ul><h3>How to use</h3><p>Take 1 sachet daily with a meal.</p><h3>Good to know</h3><p>Contains wheat, soya and yeast. Iron-free. Contains vitamin A, so speak to a doctor before use if you are pregnant. Store the sachets in a cool, dry place below 25°C, protected from light, and open each one only when you are ready to take it.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>One ready-packed sachet a day</li><li>With vitamins and minerals</li><li>675mg wheat, rice and soya extracts</li><li>Iron-free formula</li><li>30 sachets per pack, 30 days at 1 sachet a day</li></ul>",
+   "categoryCode": 1019053,
+   "weightKg": 0.35,
+   "price": 50450,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2556.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2556.standard.2.jpg"
+   ],
+   "variation": "30 Sachets",
+   "attributes": {
+    "package_content": "1 x Formula IV Plus Multi-Nutrient, 30 Sachets"
+   }
+  },
+  {
+   "sellerSku": "NL-2723",
+   "name": "Magnesium Complex Food Supplement, 60 Tablets",
+   "description": "<p>Magnesium Complex is a food supplement that provides three forms of magnesium in one tablet. The magnesium is combined with beetroot, kale, broccoli and radish. Magnesium is an essential mineral, and this tablet adds it to your daily nutrition alongside balanced meals.</p><h3>What is inside</h3><ul><li>150mg magnesium per tablet</li><li>Magnesium as glycinate, hydroxide and citrate</li><li>Beetroot, kale, broccoli and radish</li></ul><h3>How to use</h3><p>Take 1 to 2 tablets per day.</p><h3>Good to know</h3><p>Suitable for vegans. No added artificial colours, flavours, sweeteners or preservatives. If you already take a supplement with magnesium, such as Cal-Mag, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>150mg magnesium per tablet</li><li>Three forms of magnesium in one tablet</li><li>With beetroot, kale, broccoli and radish</li><li>Vegan, with no artificial colours or flavours</li><li>60 tablets per pack, 30 to 60 days</li></ul>",
+   "categoryCode": 1018899,
+   "weightKg": 0.1,
+   "price": 22200,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2723.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2723.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Magnesium Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2135",
+   "name": "Tre-en-en Grain Concentrates Food Supplement, 60 Capsules",
+   "description": "<p>Tre-en-en is a whole-food supplement made from wheat, rice and soya extracts. This is the smaller 60-capsule pack. It adds the lipids and sterols that milling strips out of everyday grains to your daily nutrition. The smaller pack is handy if you are trying it for the first time, or want something compact for travel.</p><h3>What is inside</h3><ul><li>Rice bran oil 300mg, soya bean oil 225mg and wheat germ oil 150mg per capsule</li><li>Plant sterols, including beta-sitosterol, stigmasterol and campesterol</li><li>Gamma-oryzanol and octacosanol</li><li>Gelatine capsule</li></ul><h3>How to use</h3><p>Take 1 to 3 capsules daily with meals.</p><h3>Good to know</h3><p>Contains wheat and soya. The capsule is made with gelatine, so it is not suitable for vegetarians. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Made with wheat, rice and soya extracts</li><li>Provides plant lipids and sterols</li><li>Cold-pressed and cold-processed</li><li>675mg grain concentrate blend per capsule</li><li>60 capsules per pack</li></ul>",
+   "categoryCode": 1019294,
+   "weightKg": 0.1,
+   "price": 30150,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2135.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2135.standard.2.jpg"
+   ],
+   "variation": "60 Capsules",
+   "attributes": {
+    "package_content": "1 x Tre-en-en Grain Concentrates, 60 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2565",
+   "name": "Carotenoid Complex Food Supplement, 90 Capsules",
+   "description": "<p>Carotenoid Complex is a food supplement made with fruit and vegetable concentrates and pure olive oil. This is the larger 90-capsule pack. Each capsule brings together several carotenoids, the natural red, yellow and orange colours in fruits and vegetables. The bigger pack suits people who already take it every day, or who share it with another adult at home.</p><h3>What is inside</h3><ul><li>Extracts of red bell pepper, carrot, tomato, spinach and marigold</li><li>Concentrates of strawberry, apricot and peach</li><li>Pure olive oil</li><li>Beta-carotene 1,300 mcg, alpha-carotene 550 mcg, lycopene 400 mcg, and lutein with zeaxanthin 137 mcg per capsule</li></ul><h3>How to use</h3><p>Take 1 to 3 capsules daily.</p><h3>Good to know</h3><p>Contains beta-carotene. If you smoke, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Made with fruit and vegetable concentrates</li><li>Several carotenoids in every capsule</li><li>1,300 mcg beta-carotene per capsule</li><li>Blended with pure olive oil</li><li>90 capsules per pack</li></ul>",
+   "categoryCode": 1019100,
+   "weightKg": 0.15,
+   "price": 85900,
+   "stock": 13,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2565.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2565.standard.2.jpg"
+   ],
+   "variation": "90 Capsules",
+   "attributes": {
+    "package_content": "1 x Carotenoid Complex, 90 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2557",
+   "name": "Formula IV Plus Multi-Nutrient Food Supplement, 60 Sachets",
+   "description": "<p>Formula IV Plus is a multi-nutrient food supplement in single daily sachets. This is the two-month pack. Each sachet combines vitamins and minerals with Tre-en-en grain concentrates and a malt enzyme. With 60 sachets in the box, one person is covered for 60 days, or two people for 30, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Tre-en-en grain concentrates, with 675mg of wheat, rice and soya extracts</li><li>Vitamins, including vitamin C 150mg, vitamin D 200 IU and B vitamins</li><li>Minerals, including zinc 15mg, selenium 40 mcg and iodine 100 mcg</li><li>Malt diastase enzyme, rose hips, lecithin and yeast</li></ul><h3>How to use</h3><p>Take 1 sachet daily with a meal.</p><h3>Good to know</h3><p>Contains wheat, soya and yeast. Iron-free. Contains vitamin A, so speak to a doctor before use if you are pregnant. Store the sachets in a cool, dry place below 25°C, protected from light, and open each one only when you are ready to take it.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>One ready-packed sachet a day</li><li>With vitamins and minerals</li><li>675mg wheat, rice and soya extracts</li><li>Iron-free formula</li><li>60 sachets per pack, 60 days at 1 sachet a day</li></ul>",
+   "categoryCode": 1019053,
+   "weightKg": 0.7,
+   "price": 83700,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2557.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2557.standard.2.jpg"
+   ],
+   "variation": "60 Sachets",
+   "attributes": {
+    "package_content": "1 x Formula IV Plus Multi-Nutrient, 60 Sachets"
+   }
+  },
+  {
+   "sellerSku": "NL-2782",
+   "name": "Aloe Vera Plus Drink, Orange Flavour, 1 Litre",
+   "description": "<p>Aloe Vera Plus is an orange-flavoured aloe vera drink with a herbal tea blend. It is lightly carbonated and ready to pour, with no mixing or measuring of powders. Chill it, pour a small glass and enjoy it as a refreshing part of your day, at home with family or after a long day out.</p><h3>What is inside</h3><ul><li>Aloe vera</li><li>Tea, chamomile and ginseng</li><li>Fructose and orange flavour</li><li>Citric acid, and sodium benzoate as a preservative</li></ul><h3>How to use</h3><p>Drink 50 to 100ml per day. Turn the bottle gently before pouring to mix.</p><h3>Good to know</h3><p>The drink is carbonated, so turn the bottle gently and don't shake it. Refrigerate after opening and use within 20 days. Contains a small amount of natural caffeine from tea. Before opening, store it in a cool, dry place.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Ready-to-drink aloe vera</li><li>Orange flavour</li><li>With tea, chamomile and ginseng</li><li>Lightly carbonated</li><li>1 litre bottle, 10 to 20 days at 50 to 100ml a day</li></ul>",
+   "categoryCode": 1018344,
+   "weightKg": 1.5,
+   "price": 23700,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2782.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2782.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x Aloe Vera Plus Drink, Orange Flavour, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2770",
+   "name": "Ami-Tone Amino Acid Food Supplement, 90 Tablets",
+   "description": "<p>Ami-Tone is a food supplement that combines free-form amino acids with minerals and small amounts of herbs. Amino acids are the building blocks of protein. L-arginine and L-ornithine make up most of each tablet, with L-tyrosine, L-cysteine and L-lysine alongside them. It is a simple tablet to add to your evening routine.</p><h3>What is inside</h3><ul><li>L-arginine 400mg and L-ornithine 200mg per tablet</li><li>L-tyrosine 25mg, L-cysteine 20mg and L-lysine 10mg per tablet</li><li>Potassium, magnesium and zinc</li><li>Chickweed and valerian root, 2mg each</li></ul><h3>How to use</h3><p>Take 3 tablets daily. For best results, take on an empty stomach, about three hours after a meal.</p><h3>Good to know</h3><p>Contains valerian root. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>400mg L-arginine per tablet</li><li>200mg L-ornithine per tablet</li><li>Free-form amino acids</li><li>No preservatives, sugars, starch or sodium</li><li>90 tablets per pack, 30 days at 3 tablets a day</li></ul>",
+   "categoryCode": 1017342,
+   "weightKg": 0.15,
+   "price": 76650,
+   "stock": 15,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2770.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2770.standard.2.jpg"
+   ],
+   "variation": "90 Tablets",
+   "attributes": {
+    "package_content": "1 x Ami-Tone Amino Acid, 90 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2788",
+   "name": "Beta Guard with Vitamins C and E Supplement, 100 Tablets",
+   "description": "<p>Beta Guard is a food supplement that brings beta-carotene, vitamins C and E, B vitamins and minerals together in one tablet. Its beta-carotene comes from whole carrot concentrate, a food source. It is a simple way to add several vitamins and minerals to your daily nutrition, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Beta-carotene 1.36mg, vitamin C 150mg and vitamin E 15 IU per tablet</li><li>Niacinamide 12.5mg, vitamin B6 12.5mg and vitamin B12 3 mcg per tablet</li><li>Zinc 5mg, chromium 15 mcg and selenium 7.5 mcg per tablet</li><li>Hesperidin, lemon bioflavonoid and orange peel powder</li></ul><h3>How to use</h3><p>Take 2 tablets daily with a meal.</p><h3>Good to know</h3><p>Contains yeast. Contains beta-carotene. If you smoke, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Beta-carotene from whole carrot concentrate</li><li>150mg vitamin C per tablet</li><li>With vitamin E, zinc, selenium and chromium</li><li>With vitamins B6 and B12 and niacinamide</li><li>100 tablets per pack, 50 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1019109,
+   "weightKg": 0.15,
+   "price": 69100,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2788.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2788.standard.2.jpg"
+   ],
+   "variation": "100 Tablets",
+   "attributes": {
+    "package_content": "1 x Beta Guard with Vitamins C and E, 100 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2515",
+   "name": "Botanical Balance Herbal Food Supplement, 60 Tablets",
+   "description": "<p>Botanical Balance is a herbal food supplement made with cinnamon, turmeric and curcumin. These are familiar kitchen spices in an easy tablet, combined with the mineral chromium and alpha-lipoic acid. It is a neat way to add these plant ingredients to your day, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Cinnamon extract (Cinnamomum cassia)</li><li>Curcumin extract and turmeric powder (Curcuma longa)</li><li>Chromium from yeast, 10 mcg per tablet</li><li>Alpha-lipoic acid, 12.5mg per tablet</li></ul><h3>How to use</h3><p>Take 2 tablets twice daily, before the 2 largest meals.</p><h3>Good to know</h3><p>Contains yeast. If you take any daily medicine, speak to a doctor before your first use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>With cinnamon, turmeric and curcumin</li><li>350mg botanical blend per tablet</li><li>With chromium and alpha-lipoic acid</li><li>Easy to take before your main meals</li><li>60 tablets per pack, 15 days at 4 tablets a day</li></ul>",
+   "categoryCode": 1018416,
+   "weightKg": 0.1,
+   "price": 39250,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2515.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2515.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Botanical Balance Herbal Supplement, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2512",
+   "name": "Chewable All-C Vitamin C Supplement, 90 Chewable Tablets",
+   "description": "<p>Chewable All-C is a vitamin C food supplement in a sweet, chewable tablet. There is nothing to swallow whole and no water needed, so it suits people who don't like taking tablets. It is made with orange juice powder, rose hips and acerola cherry, and one tablet a day is all it takes.</p><h3>What is inside</h3><ul><li>Vitamin C, 206mg per tablet, from ascorbic acid, rose hips and acerola</li><li>Neo-Plex concentrate, 114mg, from orange juice, orange peel and citrus bioflavonoids</li><li>Rutin, hesperidin and lemon bioflavonoid, 5mg each</li><li>Sucrose, glucose and fructose, with natural and artificial flavours</li></ul><h3>How to use</h3><p>Take 1 chewable tablet daily.</p><h3>Good to know</h3><p>Contains sugars. If you already take another vitamin C supplement, count both towards your daily amount. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>206mg vitamin C per tablet</li><li>Chewable, with no water needed</li><li>With rose hips and acerola cherry</li><li>Made with orange juice powder and orange peel</li><li>90 tablets per pack, 90 days at 1 tablet a day</li></ul>",
+   "categoryCode": 1019673,
+   "weightKg": 0.15,
+   "price": 37500,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2512.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2512.standard.2.jpg"
+   ],
+   "variation": "90 Chewable Tablets",
+   "attributes": {
+    "package_content": "1 x Chewable All-C Vitamin C, 90 Chewable Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2513",
+   "name": "CoQ10 Food Supplement with Grape Polyphenols, 60 Capsules",
+   "description": "<p>This is a CoQ10 food supplement combined with grape extracts and plant lipids. CoQ10, short for coenzyme Q10, is a substance that the body makes and that is also found in some foods. Two capsules a day provide 100mg, and they fit easily into your routine alongside balanced meals.</p><h3>What is inside</h3><ul><li>CoQ10 (ubiquinone), 50mg per capsule</li><li>Rice bran oil, soya phytosterol concentrate and rice tocotrienols</li><li>Grape skin extract and whole grape extract</li><li>L-cysteine, coconut MCT oil and sunflower lecithin</li></ul><h3>How to use</h3><p>Take 2 capsules daily with food.</p><h3>Good to know</h3><p>Contains soya. If you take blood thinners, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>100mg CoQ10 per 2 capsules</li><li>With grape skin and whole grape extract</li><li>With rice bran oil and soya phytosterols</li><li>Taken with food, once a day</li><li>60 capsules per pack, 30 days at 2 capsules a day</li></ul>",
+   "categoryCode": 1019116,
+   "weightKg": 0.1,
+   "price": 68750,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2513.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2513.standard.2.jpg"
+   ],
+   "variation": "60 Capsules",
+   "attributes": {
+    "package_content": "1 x CoQ10 with Grape Polyphenols, 60 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2892",
+   "name": "Cruciferous Plus Food Supplement, 60 Tablets",
+   "description": "<p>Cruciferous Plus is a food supplement made with broccoli, radish, kale, mustard and watercress. These vegetables all belong to the cruciferous family, and few of us eat them every day. One small tablet adds their extracts to your daily nutrition, alongside balanced meals and the vegetables already on your plate.</p><h3>What is inside</h3><ul><li>Broccoli, radish and kale extracts</li><li>Mustard extract and concentrate, with watercress concentrate</li><li>Orange extract and liquorice root extract</li><li>Soya milk powder</li></ul><h3>How to use</h3><p>Take 1 tablet daily with a meal.</p><h3>Good to know</h3><p>Contains soya and mustard. Contains liquorice root extract. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Broccoli, radish, kale, mustard and watercress</li><li>525mg vegetable blend per tablet</li><li>Just one tablet a day</li><li>No animal-derived ingredients</li><li>60 tablets per pack, 60 days at 1 tablet a day</li></ul>",
+   "categoryCode": 1019476,
+   "weightKg": 0.1,
+   "price": 43300,
+   "stock": 10,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2892.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2892.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Cruciferous Plus, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2896",
+   "name": "Feminine Herbal Complex Food Supplement, 60 Tablets",
+   "description": "<p>Feminine Herbal Complex is a food supplement for women made with extracts of 10 herbs. Wild yam, red sage and vitex are among the herbs in the blend, together with everyday names such as ginger and dandelion. One tablet in the morning and one at night makes it simple to remember.</p><h3>What is inside</h3><ul><li>Wild yam, red sage, St John's Wort and vitex</li><li>Lady's mantle, Chinese angelica and skullcap</li><li>Ginger, dandelion and liquorice root</li></ul><h3>How to use</h3><p>Adults: take 1 tablet each morning and night, or as directed by a physician.</p><h3>Good to know</h3><p>Not to be taken during pregnancy. Contains St John's Wort, which can stop some medicines from working properly, including contraceptive pills, antidepressants and blood thinners. If you take any medicine, speak to a doctor or pharmacist before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Blend of 10 herbs for women</li><li>With wild yam, red sage and vitex</li><li>With ginger, dandelion and liquorice root</li><li>One tablet morning and night</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1018441,
+   "weightKg": 0.1,
+   "price": 59050,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2896.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2896.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Feminine Herbal Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2789",
+   "name": "Fibre Tablets Food Supplement, 120 Tablets",
+   "description": "<p>Fibre Tablets are a food supplement that provides a blend of soluble and insoluble fibre from eight sources. If powders and drink mixes are not for you, tablets are a tidy way to add fibre to your day. The fibre comes from grains, fruits and other plants, and the pack needs no blender, scoop or mixing.</p><h3>What is inside</h3><ul><li>Fibre, 500mg per tablet</li><li>Rice bran, oat fibre, barley bran and soya fibre</li><li>Acacia, apple pectin, carrageenan and orange fibre</li></ul><h3>How to use</h3><p>Take 4 tablets daily with a full glass of water.</p><h3>Good to know</h3><p>Contains soya, oats and barley. Always take the tablets with a full glass of water. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Soluble and insoluble fibre</li><li>2g fibre per 4 tablets</li><li>Fibre from eight plant sources</li><li>No mixing or measuring</li><li>120 tablets per pack, 30 days at 4 tablets a day</li></ul>",
+   "categoryCode": 1019223,
+   "weightKg": 0.15,
+   "price": 34550,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2789.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2789.standard.2.jpg"
+   ],
+   "variation": "120 Tablets",
+   "attributes": {
+    "package_content": "1 x Fibre Tablets, 120 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2790",
+   "name": "Flavonoid Complex Food Supplement, 60 Tablets",
+   "description": "<p>Flavonoid Complex is a food supplement made with extracts of fruits, vegetables and green tea. Flavonoids are natural plant compounds found in foods such as berries, grapes, citrus fruits and tea. Two tablets a day add a broad mix of them to your daily nutrition, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Flavonoid Complex blend, 327mg per tablet</li><li>Cranberry, elderberry, and red and black grape skin extracts</li><li>Kale concentrate, beet concentrate and green tea extract</li><li>Orange, lemon and grapefruit extracts</li><li>Vitamin C, 50mg per tablet</li></ul><h3>How to use</h3><p>Take 2 tablets daily with a meal.</p><h3>Good to know</h3><p>Contains grapefruit extract, which can affect some medicines. If you take any medicine, ask a pharmacist before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>With cranberry, elderberry and grape extracts</li><li>With kale, beet and green tea</li><li>With orange, lemon and grapefruit extracts</li><li>50mg vitamin C per tablet</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1019511,
+   "weightKg": 0.1,
+   "price": 39000,
+   "stock": 15,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2790.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2790.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Flavonoid Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2897",
+   "name": "Masculine Herbal Complex Food Supplement, 60 Tablets",
+   "description": "<p>Masculine Herbal Complex is a food supplement for men made with extracts of nine plants. Saw palmetto, oats and damiana are among the plants in the blend, alongside celery seed, yarrow and astragalus. One tablet in the morning and one at night makes it simple to remember.</p><h3>What is inside</h3><ul><li>Saw palmetto, oats, celery seed and damiana</li><li>Yarrow, St John's Wort and skullcap</li><li>Astragalus and chilli</li></ul><h3>How to use</h3><p>Adults: take 1 tablet each morning and night, or as directed by a physician.</p><h3>Good to know</h3><p>Contains celery and oats. Contains St John's Wort, which can stop some medicines from working properly, including contraceptive pills, antidepressants and blood thinners. If you take any medicine, speak to a doctor or pharmacist before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Blend of nine plants for men</li><li>With saw palmetto, oats and damiana</li><li>With celery seed, yarrow and astragalus</li><li>One tablet morning and night</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1018649,
+   "weightKg": 0.1,
+   "price": 66350,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2897.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2897.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Masculine Herbal Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2915",
+   "name": "Instant Herbal Tea Blend with Ginseng, 15 Sticks, 30 Servings",
+   "description": "<p>This is a lemon-flavoured instant tea made with green, black and white tea and herbal extracts. It mixes straight into hot or cold water, so there is no tea bag, kettle or strainer to worry about. Each slim stick makes two servings, which makes it easy to keep at home, at work or in your bag.</p><h3>What is inside</h3><ul><li>Tea blend of green, black and white tea, with caffeine powder</li><li>Panax ginseng, codonopsis and rhodiola extracts</li><li>Fructose, lemon flavour and honey</li><li>85mg caffeine per serving</li></ul><h3>How to use</h3><p>Mix half a stick (1.8g) with 250ml of hot or cold water.</p><h3>Good to know</h3><p>Contains caffeine, 85mg per serving. Not recommended for children, pregnant or breastfeeding women, or people sensitive to caffeine. Contains honey. Store in a cool, dry place and close an opened stick tightly.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Green, black and white tea</li><li>With ginseng, codonopsis and rhodiola</li><li>Lemon flavour, for hot or cold water</li><li>1g of sugar per serving</li><li>15 sticks per pack, 30 servings of half a stick</li></ul>",
+   "categoryCode": 1002939,
+   "weightKg": 0.15,
+   "price": 79050,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2915.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2915.standard.2.jpg"
+   ],
+   "attributes": {
+    "package_content": "1 x Instant Herbal Tea Blend with Ginseng, 15 Sticks",
+    "drinks": "1 Pack"
+   }
+  },
+  {
+   "sellerSku": "NL-2671",
+   "name": "Omega-3 Plus Fish Oil Food Supplement, 90 Capsules",
+   "description": "<p>Omega-3 Plus is a fish oil food supplement that provides eight omega-3 fatty acids, including EPA and DHA. Oily fish is the usual food source of these fats, but it isn't on every table every day. Three capsules with your meals add them to your daily nutrition, with no fish to buy, clean or cook.</p><h3>What is inside</h3><ul><li>Total omega-3 fatty acids, 357mg per capsule</li><li>EPA 153mg, DHA 160mg and DPA 17mg per capsule</li><li>Omega-3 concentrate from anchovy, mackerel, sardine and tuna, plus salmon oil</li><li>Gelatine capsule</li></ul><h3>How to use</h3><p>Take 3 capsules daily with meals.</p><h3>Good to know</h3><p>Contains fish (anchovy, mackerel, salmon, sardine, tuna). The capsule is made with gelatine, so it is not suitable for vegetarians. If you take blood thinners, speak to a doctor before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>460mg EPA and 480mg DHA per 3 capsules</li><li>Eight omega-3 fatty acids</li><li>Made with fish oil concentrate and salmon oil</li><li>Fish oil tested for over 200 contaminants</li><li>90 capsules per pack, 30 days at 3 capsules a day</li></ul>",
+   "categoryCode": 1019362,
+   "weightKg": 0.2,
+   "price": 55800,
+   "stock": 10,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2671.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2671.standard.2.jpg"
+   ],
+   "variation": "90 Capsules",
+   "attributes": {
+    "package_content": "1 x Omega-3 Plus Fish Oil, 90 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2503",
+   "name": "PhytoDefence Plant Nutrient Food Supplement, 30 Sachets",
+   "description": "<p>PhytoDefence is a food supplement that packs fruit and vegetable extracts into one daily sachet. Each sachet holds three carotenoid capsules, two flavonoid tablets and one cruciferous vegetable tablet. Everything for the day is already counted out, so you can take it at home or carry it with you.</p><h3>What is inside</h3><ul><li>Carrot, red bell pepper, tomato, spinach, apricot, strawberry and peach</li><li>Berry, grape, orange, lemon and grapefruit extracts, with beet</li><li>Broccoli, radish, kale, mustard and watercress</li><li>Vitamin C, 100mg per sachet, with olive oil</li></ul><h3>How to use</h3><p>Take 1 sachet daily with food.</p><h3>Good to know</h3><p>Contains soya and mustard. Contains grapefruit extract, which can affect some medicines, so ask a pharmacist before use if you take any medicine. Contains beta-carotene. If you smoke, speak to a doctor before use. Store the sachets in a cool, dry place below 25°C, protected from light, and open each one only when you are ready to take it.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Six pieces in every daily sachet</li><li>Three Carotenoid Complex capsules</li><li>Two Flavonoid Complex tablets</li><li>One Cruciferous Plus tablet</li><li>30 sachets per pack, 30 days at 1 sachet a day</li></ul>",
+   "categoryCode": 1019109,
+   "weightKg": 0.45,
+   "price": 142150,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2503.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2503.standard.2.jpg"
+   ],
+   "variation": "30 Sachets",
+   "attributes": {
+    "package_content": "1 x PhytoDefence Plant Nutrients, 30 Sachets"
+   }
+  },
+  {
+   "sellerSku": "NL-2520",
+   "name": "Vegan D Vitamin D3 and D2 Food Supplement, 90 Tablets",
+   "description": "<p>Vegan D is a vitamin D food supplement made without animal ingredients. Many vitamin D3 supplements are made from wool or fish. This one uses lichen for vitamin D3, with yeast and mushrooms for vitamin D2, so it suits vegans and vegetarians as part of their daily nutrition.</p><h3>What is inside</h3><ul><li>Vitamin D, 10 mcg per tablet</li><li>Vitamin D3 from lichen</li><li>Vitamin D2 from yeast and mushrooms</li></ul><h3>How to use</h3><p>Take 1 to 2 tablets daily with a meal.</p><h3>Good to know</h3><p>Contains yeast. If you already take a supplement with vitamin D, such as Cal-Mag, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>10 mcg vitamin D per tablet</li><li>With both vitamin D3 and vitamin D2</li><li>Vitamin D3 from lichen</li><li>Suitable for vegans</li><li>90 tablets per pack, 45 to 90 days</li></ul>",
+   "categoryCode": 1019697,
+   "weightKg": 0.15,
+   "price": 19950,
+   "stock": 10,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2520.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2520.standard.2.jpg"
+   ],
+   "variation": "90 Tablets",
+   "attributes": {
+    "package_content": "1 x Vegan D Vitamin D3 and D2, 90 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2894",
+   "name": "Vita Guard Children's Chewable Supplement, 120 Tablets",
+   "description": "<p>Vita Guard is a chewable food supplement for children, made with fruit and vegetable concentrates. It is sweetened with fructose and fruit juice concentrates, so it tastes like fruit, not medicine. Two tablets with a meal add vitamins A, C and E and zinc to your child's daily nutrition.</p><h3>What is inside</h3><ul><li>Vitamin A 1,250 IU, vitamin C 30mg and vitamin E 7.5 IU per tablet</li><li>Zinc 3.75mg and selenium 10 mcg per tablet</li><li>Carrot, apricot, peach, strawberry and tomato</li><li>Cranberry, green tea, berry, lemon and orange</li></ul><h3>How to use</h3><p>Chew 2 tablets daily with a meal.</p><h3>Good to know</h3><p>For children who can chew a tablet comfortably. Contains yeast. Contains fructose and fruit juice concentrates. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Children's food supplement. An adult should supervise use. Follow the directions on the pack. Keep out of reach of children. If your child takes medicine or has a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Chewable tablets for children</li><li>With vitamins A, C and E, zinc and selenium</li><li>With carrot, tomato, berry and citrus extracts</li><li>No artificial colours or preservatives</li><li>120 tablets per pack, 60 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1000153,
+   "weightKg": 0.2,
+   "price": 69600,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2894.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2894.standard.2.jpg"
+   ],
+   "variation": "120 Tablets",
+   "attributes": {
+    "package_content": "1 x Vita Guard Children's Chewable, 120 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2893",
+   "name": "Vita Squares Children's Chewable Multivitamin, 180 Tablets",
+   "description": "<p>Vita Squares is a chewable multivitamin and mineral food supplement for children. It combines vitamins and minerals with Tre-en-en grain concentrates, sweetened with fructose and fruit juice. Three tablets a day with food are easy to work into family mealtimes.</p><h3>What is inside</h3><ul><li>Vitamins A, C, D and E, with B vitamins</li><li>Vitamin C 20mg, vitamin D 133 IU and vitamin A 1,000 IU per tablet</li><li>Iron 2mg, zinc 2.5mg and iodine 25 mcg per tablet</li><li>Tre-en-en grain concentrates from wheat, rice and soya</li></ul><h3>How to use</h3><p>Chew 3 tablets daily with food.</p><h3>Good to know</h3><p>Contains wheat, soya and yeast. Contains iron, so keep the pack well away from children between uses. Don't give it together with another multivitamin unless a doctor or pharmacist says so. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Children's food supplement. An adult should supervise use. Follow the directions on the pack. Keep out of reach of children. If your child takes medicine or has a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Vitamins and minerals for children</li><li>With Tre-en-en grain concentrates</li><li>Sweetened with fructose and fruit juice</li><li>No artificial colours or preservatives</li><li>180 tablets per pack, 60 days at 3 tablets a day</li></ul>",
+   "categoryCode": 1000153,
+   "weightKg": 0.25,
+   "price": 48450,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2893.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2893.standard.2.jpg"
+   ],
+   "variation": "180 Tablets",
+   "attributes": {
+    "package_content": "1 x Vita Squares Children's Chewable Multivitamin, 180 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2541",
+   "name": "Vitamin B Complex Sustained Release, 60 Tablets",
+   "description": "<p>Vitamin B Complex is a food supplement that provides eight B vitamins in one sustained release tablet. The tablet releases its vitamins gradually, so you take it only once a day. It also contains choline and inositol, and has no animal-derived ingredients, which makes it suitable for vegetarians and vegans.</p><h3>What is inside</h3><ul><li>Vitamins B1, B2 and B6, 50mg each per tablet</li><li>Niacinamide 200mg and pantothenic acid 200mg per tablet</li><li>Folic acid 400 mcg, biotin 300 mcg and vitamin B12 200 mcg per tablet</li><li>Choline 100mg, inositol 100mg and PABA 50mg per tablet</li></ul><h3>How to use</h3><p>Adults: take 1 tablet daily with a meal.</p><h3>Good to know</h3><p>Swallow the tablet whole. Contains 50mg of vitamin B6, a high amount. Don't combine it with other B6 supplements, and ask a doctor or pharmacist before taking it for a long time. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Eight B vitamins in one tablet</li><li>Sustained release tablet</li><li>With choline and inositol</li><li>No animal-derived ingredients</li><li>60 tablets per pack, 60 days at 1 tablet a day</li></ul>",
+   "categoryCode": 1019559,
+   "weightKg": 0.1,
+   "price": 70850,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2541.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2541.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Vitamin B Complex Sustained Release, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2774",
+   "name": "Vitamin E 200 IU Food Supplement, 60 Capsules",
+   "description": "<p>This is a vitamin E food supplement that provides 200 IU in one daily capsule. Vitamin E is found in foods such as vegetable oils, nuts and seeds. It dissolves in fat, so the capsule is best taken with a meal. One capsule a day is easy to remember, alongside balanced meals.</p><h3>What is inside</h3><ul><li>Vitamin E (d-alpha-tocopherol), 200 IU per capsule</li></ul><h3>How to use</h3><p>Take 1 capsule daily with a meal.</p><h3>Good to know</h3><p>Contains soya. If you take blood thinners, speak to a doctor before use. If you already take a supplement with vitamin E, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>200 IU vitamin E per capsule</li><li>In the d-alpha-tocopherol form</li><li>Just one capsule a day</li><li>Taken with a meal</li><li>60 capsules per pack, 60 days at 1 capsule a day</li></ul>",
+   "categoryCode": 1019711,
+   "weightKg": 0.1,
+   "price": 35100,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2774.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2774.standard.2.jpg"
+   ],
+   "variation": "60 Capsules",
+   "attributes": {
+    "package_content": "1 x Vitamin E 200 IU, 60 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2561",
+   "name": "Wheat Germ Oil Food Supplement, 60 Capsules",
+   "description": "<p>Wheat Germ Oil is a food supplement made with whole, cold-pressed wheat germ oil in a daily capsule. Wheat germ is the small, nutrient-rich core of the grain, and much of it is removed when flour is milled. One capsule a day adds its oil and natural vitamin E to your daily nutrition.</p><h3>What is inside</h3><ul><li>Cold-pressed wheat germ oil, 730mg per capsule</li><li>Vitamin E (d-alpha-tocopherol), 57 IU per capsule</li></ul><h3>How to use</h3><p>Take 1 capsule daily with a meal.</p><h3>Good to know</h3><p>Contains wheat. If you already take a vitamin E supplement, check the total amount with a pharmacist. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>730mg cold-pressed wheat germ oil per capsule</li><li>Provides 57 IU vitamin E per capsule</li><li>Whole wheat germ oil</li><li>Just one capsule a day</li><li>60 capsules per pack, 60 days at 1 capsule a day</li></ul>",
+   "categoryCode": 1019294,
+   "weightKg": 0.1,
+   "price": 41450,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2561.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2561.standard.2.jpg"
+   ],
+   "variation": "60 Capsules",
+   "attributes": {
+    "package_content": "1 x Wheat Germ Oil, 60 Capsules"
+   }
+  },
+  {
+   "sellerSku": "NL-2021",
+   "name": "LDC Light Duty Cleaner Concentrate, 1 Litre",
+   "description": "<p>LDC is a concentrated liquid cleaner for dishes, household surfaces and the hand-washing of delicate clothes. One bottle can take the place of several products under the sink. Because it is concentrated, you mix it with water before use, so 1 litre makes about 6 litres of ready-to-use cleaner. Keep a mixed bottle by the kitchen sink and another for the rest of the house.</p><h3>Where to use it</h3><ul><li>Dishes: crockery, pots, pans, glassware, fine china and ceramic ware. Soak heavily soiled items first</li><li>Surfaces: walls, tiles, waxed floors, sinks, baths and other household surfaces</li><li>Delicate fabrics: nylon, rayon, cotton, polyester and other synthetics, including lycra</li><li>Hands: can be used as a mild liquid hand soap</li></ul><h3>How to use</h3><p>Mix 1 part LDC with 5 parts water.</p><h3>Good to know</h3><p>Not suitable for silk. Contains fragrance, colourant and preservatives, so stop using it if your skin reacts. Store in a cool, dry place, and label any bottle you mix it in.</p><p>Household cleaner. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Concentrated: 1 litre makes about 6 litres</li><li>For dishes, pots, glassware and fine china</li><li>For walls, tiles, sinks and baths</li><li>Can be used in cold or salt water</li><li>1 litre bottle</li></ul>",
+   "categoryCode": 1029842,
+   "weightKg": 1.1,
+   "price": 32900,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2021.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2021.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x LDC Light Duty Cleaner Concentrate, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2016",
+   "name": "Super 10 Fragranced Cleaner Concentrate, 1 Litre",
+   "description": "<p>Super 10 Fragranced is a concentrated multi-purpose cleaner for tough jobs around the home, workshop and workplace. Mix it stronger for greasy engines and ovens, or weaker for floors, carpets and stained clothes. Because it is concentrated, 1 litre makes up to 11 litres of ready-to-use cleaner, so one bottle can replace a cupboard full of separate products.</p><h3>Where to use it</h3><ul><li>Extra heavy jobs: car engines, clean car parts and tools, ovens, grills, aluminium frames, chrome and scuff marks</li><li>Heavy jobs: tile grouting, all floor surfaces, carpets, upholstery and fabrics</li><li>Stains: non-permanent ink, lipstick marks and clothing stains</li><li>Also for brushes and combs</li></ul><h3>How to use</h3><p>Extra heavy cleaning: mix 1 part Super 10 with 3 parts water. Heavy cleaning: mix 1 part with 10 parts water.</p><h3>Good to know</h3><p>Test fabrics, carpets and upholstery on a hidden spot first to check that the colour doesn't run. Wear gloves for heavy cleaning. Store in a cool, dry place, and label any bottle you mix it in.</p><p>Household cleaner. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Concentrated: 1 litre makes up to 11 litres</li><li>For grease on ovens, grills, engines and tools</li><li>For floors, tile grouting, carpets and fabrics</li><li>Fragranced</li><li>1 litre bottle</li></ul>",
+   "categoryCode": 1013347,
+   "weightKg": 1.1,
+   "price": 28100,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2016.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2016.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x Super 10 Fragranced Cleaner Concentrate, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2742",
+   "name": "Super Gro Soil Water Penetrant Concentrate, 1 Litre",
+   "description": "<p>Super Gro is a concentrated wetting agent that helps water soak into the soil and reach plant roots. When soil is dry or hard, much of the water you pour simply runs off. A few drops of Super Gro in your watering can help the water sink in, so your plants make better use of it. You need only 1ml for each litre of water, so this bottle covers a lot of watering cans for a home garden.</p><h3>What to know about it</h3><ul><li>Wetting agent: ethoxylated alkyl phenol, 20%</li><li>Use on garden beds, farms, lawns and potted plants</li><li>Can be sprayed on leaves and roots</li></ul><h3>How to use</h3><p>Fill a container with water, add 1ml (about 20 drops) of Super Gro for each litre of water, and stir gently. Spray on the leaves and roots of plants, early in the morning or late in the afternoon.</p><h3>Good to know</h3><p>Stop using it two weeks before harvest. Super Gro is not a fertiliser, so keep feeding your plants as usual. Store in a cool, dry place below 30°C.</p><p>Garden product. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Reduces the surface tension of water so that it soaks in</li><li>Cuts water lost to run-off and evaporation</li><li>For all indoor and outdoor plants</li><li>Works alongside plant foods and fertilisers</li><li>1 litre bottle, enough for 1,000 litres of water</li></ul>",
+   "categoryCode": 1003160,
+   "weightKg": 1.1,
+   "price": 23450,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2742.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2742.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x Super Gro Soil Water Penetrant, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2741",
+   "name": "Super Gro Soil Water Penetrant Concentrate, 5 Litres",
+   "description": "<p>Super Gro is a concentrated wetting agent that helps water soak into the soil and reach plant roots. This is the large 5-litre pack. On a farm or a big garden, water that runs off is time and money lost. Mixed into your watering or spraying water, Super Gro helps the water sink in, so your crops and plants make better use of it. At 1ml per litre, 100ml is enough for a 100-litre tank.</p><h3>What to know about it</h3><ul><li>Wetting agent: ethoxylated alkyl phenol, 20%</li><li>Use on garden beds, farms, lawns and potted plants</li><li>Can be sprayed on leaves and roots</li></ul><h3>How to use</h3><p>Fill a container with water, add 1ml (about 20 drops) of Super Gro for each litre of water, and stir gently. Spray on the leaves and roots of plants, early in the morning or late in the afternoon.</p><h3>Good to know</h3><p>Stop using it two weeks before harvest. Super Gro is not a fertiliser, so keep feeding your plants as usual. Store in a cool, dry place below 30°C.</p><p>Garden product. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Reduces the surface tension of water so that it soaks in</li><li>Cuts water lost to run-off and evaporation</li><li>For all indoor and outdoor plants</li><li>Works alongside plant foods and fertilisers</li><li>5 litre container, enough for 5,000 litres of water</li></ul>",
+   "categoryCode": 1003160,
+   "weightKg": 5.3,
+   "price": 99550,
+   "stock": 14,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2741.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2741.standard.2.jpg"
+   ],
+   "variation": "5 Litres",
+   "attributes": {
+    "package_content": "1 x Super Gro Soil Water Penetrant, 5 Litres"
+   }
+  }
+ ]
+}
