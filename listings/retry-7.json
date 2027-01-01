@@ -1,0 +1,131 @@
+{
+ "shopId": "SHOP_ID",
+ "products": [
+  {
+   "sellerSku": "NL-2893",
+   "name": "Vita Squares Children's Chewable Multivitamin, 180 Tablets",
+   "description": "<p>Vita Squares is a chewable multivitamin and mineral food supplement for children. It combines vitamins and minerals with Tre-en-en grain concentrates, sweetened with fructose and fruit juice. Three tablets a day with food are easy to work into family mealtimes.</p><h3>What is inside</h3><ul><li>Vitamins A, C, D and E, with B vitamins</li><li>Vitamin C 20mg, vitamin D 133 IU and vitamin A 1,000 IU per tablet</li><li>Iron 2mg, zinc 2.5mg and iodine 25 mcg per tablet</li><li>Tre-en-en grain concentrates from wheat, rice and soya</li></ul><h3>How to use</h3><p>Chew 3 tablets daily with food.</p><h3>Good to know</h3><p>Contains wheat, soya and yeast. Contains iron, so keep the pack well away from children between uses. Don't give it together with another multivitamin unless a doctor or pharmacist says so. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Children's food supplement. An adult should supervise use. Follow the directions on the pack. Keep out of reach of children. If your child takes medicine or has a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Vitamins and minerals for children</li><li>With Tre-en-en grain concentrates</li><li>Sweetened with fructose and fruit juice</li><li>No artificial colours or preservatives</li><li>180 tablets per pack, 60 days at 3 tablets a day</li></ul>",
+   "categoryCode": 1019053,
+   "weightKg": 0.25,
+   "price": 48450,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2893.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2893.standard.2.jpg"
+   ],
+   "variation": "180 Tablets",
+   "attributes": {
+    "package_content": "1 x Vita Squares Children's Chewable Multivitamin, 180 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2894",
+   "name": "Vita Guard Children's Chewable Supplement, 120 Tablets",
+   "description": "<p>Vita Guard is a chewable food supplement for children, made with fruit and vegetable concentrates. It is sweetened with fructose and fruit juice concentrates, so it tastes like fruit, not medicine. Two tablets with a meal add vitamins A, C and E and zinc to your child's daily nutrition.</p><h3>What is inside</h3><ul><li>Vitamin A 1,250 IU, vitamin C 30mg and vitamin E 7.5 IU per tablet</li><li>Zinc 3.75mg and selenium 10 mcg per tablet</li><li>Carrot, apricot, peach, strawberry and tomato</li><li>Cranberry, green tea, berry, lemon and orange</li></ul><h3>How to use</h3><p>Chew 2 tablets daily with a meal.</p><h3>Good to know</h3><p>For children who can chew a tablet comfortably. Contains yeast. Contains fructose and fruit juice concentrates. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Children's food supplement. An adult should supervise use. Follow the directions on the pack. Keep out of reach of children. If your child takes medicine or has a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Chewable tablets for children</li><li>With vitamins A, C and E, zinc and selenium</li><li>With carrot, tomato, berry and citrus extracts</li><li>No artificial colours or preservatives</li><li>120 tablets per pack, 60 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1019109,
+   "weightKg": 0.2,
+   "price": 69600,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2894.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2894.standard.2.jpg"
+   ],
+   "variation": "120 Tablets",
+   "attributes": {
+    "package_content": "1 x Vita Guard Children's Chewable, 120 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2016",
+   "name": "Super 10 Fragranced Cleaner Concentrate, 1 Litre",
+   "description": "<p>Super 10 Fragranced is a concentrated multi-purpose cleaner for tough jobs around the home, workshop and workplace. Mix it stronger for greasy engines and ovens, or weaker for floors, carpets and stained clothes. Because it is concentrated, 1 litre makes up to 11 litres of ready-to-use cleaner, so one bottle can replace a cupboard full of separate products.</p><h3>Where to use it</h3><ul><li>Extra heavy jobs: car engines, clean car parts and tools, ovens, grills, aluminium frames, chrome and scuff marks</li><li>Heavy jobs: tile grouting, all floor surfaces, carpets, upholstery and fabrics</li><li>Stains: non-permanent ink, lipstick marks and clothing stains</li><li>Also for brushes and combs</li></ul><h3>How to use</h3><p>Extra heavy cleaning: mix 1 part Super 10 with 3 parts water. Heavy cleaning: mix 1 part with 10 parts water.</p><h3>Good to know</h3><p>Test fabrics, carpets and upholstery on a hidden spot first to check that the colour doesn't run. Wear gloves for heavy cleaning. Store in a cool, dry place, and label any bottle you mix it in.</p><p>Household cleaner. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Concentrated: 1 litre makes up to 11 litres</li><li>For grease on ovens, grills, engines and tools</li><li>For floors, tile grouting, carpets and fabrics</li><li>Fragranced</li><li>1 litre bottle</li></ul>",
+   "categoryCode": 1013658,
+   "weightKg": 1.1,
+   "price": 28100,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2016.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2016.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x Super 10 Fragranced Cleaner Concentrate, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2021",
+   "name": "LDC Light Duty Cleaner Concentrate, 1 Litre",
+   "description": "<p>LDC is a concentrated liquid cleaner for dishes, household surfaces and the hand-washing of delicate clothes. One bottle can take the place of several products under the sink. Because it is concentrated, you mix it with water before use, so 1 litre makes about 6 litres of ready-to-use cleaner. Keep a mixed bottle by the kitchen sink and another for the rest of the house.</p><h3>Where to use it</h3><ul><li>Dishes: crockery, pots, pans, glassware, fine china and ceramic ware. Soak heavily soiled items first</li><li>Surfaces: walls, tiles, waxed floors, sinks, baths and other household surfaces</li><li>Delicate fabrics: nylon, rayon, cotton, polyester and other synthetics, including lycra</li><li>Hands: can be used as a mild liquid hand soap</li></ul><h3>How to use</h3><p>Mix 1 part LDC with 5 parts water.</p><h3>Good to know</h3><p>Not suitable for silk. Contains fragrance, colourant and preservatives, so stop using it if your skin reacts. Store in a cool, dry place, and label any bottle you mix it in.</p><p>Household cleaner. Not for drinking. Keep out of reach of children. Avoid contact with your eyes. Follow the directions on the pack.</p>",
+   "shortDescription": "<ul><li>Concentrated: 1 litre makes about 6 litres</li><li>For dishes, pots, glassware and fine china</li><li>For walls, tiles, sinks and baths</li><li>Can be used in cold or salt water</li><li>1 litre bottle</li></ul>",
+   "categoryCode": 1029843,
+   "weightKg": 1.1,
+   "price": 32900,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2021.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2021.standard.2.jpg"
+   ],
+   "variation": "1 Litre",
+   "attributes": {
+    "package_content": "1 x LDC Light Duty Cleaner Concentrate, 1 Litre"
+   }
+  },
+  {
+   "sellerSku": "NL-2896",
+   "name": "Feminine Herbal Complex Food Supplement, 60 Tablets",
+   "description": "<p>Feminine Herbal Complex is a food supplement for women made with extracts of 10 herbs. Wild yam, red sage and vitex are among the herbs in the blend, together with everyday names such as ginger and dandelion. One tablet in the morning and one at night makes it simple to remember.</p><h3>What is inside</h3><ul><li>Wild yam, red sage, St John's Wort and vitex</li><li>Lady's mantle, Chinese angelica and skullcap</li><li>Ginger, dandelion and liquorice root</li></ul><h3>How to use</h3><p>Adults: take 1 tablet each morning and night, or as directed by a physician.</p><h3>Good to know</h3><p>Not to be taken during pregnancy. Contains St John's Wort, which can stop some medicines from working properly, including hormonal birth control, antidepressants and blood thinners. If you take any medicine, speak to a doctor or pharmacist before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Blend of 10 herbs for women</li><li>With wild yam, red sage and vitex</li><li>With ginger, dandelion and liquorice root</li><li>One tablet morning and night</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1018441,
+   "weightKg": 0.1,
+   "price": 59050,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2896.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2896.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Feminine Herbal Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2897",
+   "name": "Masculine Herbal Complex Food Supplement, 60 Tablets",
+   "description": "<p>Masculine Herbal Complex is a food supplement for men made with extracts of nine plants. Saw palmetto, oats and damiana are among the plants in the blend, alongside celery seed, yarrow and astragalus. One tablet in the morning and one at night makes it simple to remember.</p><h3>What is inside</h3><ul><li>Saw palmetto, oats, celery seed and damiana</li><li>Yarrow, St John's Wort and skullcap</li><li>Astragalus and chilli</li></ul><h3>How to use</h3><p>Adults: take 1 tablet each morning and night, or as directed by a physician.</p><h3>Good to know</h3><p>Contains celery and oats. Contains St John's Wort, which can stop some medicines from working properly, including hormonal birth control, antidepressants and blood thinners. If you take any medicine, speak to a doctor or pharmacist before use. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Blend of nine plants for men</li><li>With saw palmetto, oats and damiana</li><li>With celery seed, yarrow and astragalus</li><li>One tablet morning and night</li><li>60 tablets per pack, 30 days at 2 tablets a day</li></ul>",
+   "categoryCode": 1018649,
+   "weightKg": 0.1,
+   "price": 66350,
+   "stock": 11,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2897.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2897.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Masculine Herbal Complex, 60 Tablets"
+   }
+  },
+  {
+   "sellerSku": "NL-2541",
+   "name": "Vitamin B Complex Sustained Release, 60 Tablets",
+   "description": "<p>Vitamin B Complex is a food supplement that provides eight B vitamins in one sustained release tablet. The tablet releases its vitamins gradually, so you take it only once a day. It also contains choline and inositol, and has no animal-derived ingredients, which makes it suitable for vegetarians and vegans.</p><h3>What is inside</h3><ul><li>Vitamins B1, B2 and B6, 50mg each per tablet</li><li>Niacinamide 200mg and pantothenic acid 200mg per tablet</li><li>Vitamin B9 400 mcg, biotin 300 mcg and vitamin B12 200 mcg per tablet</li><li>Choline 100mg, inositol 100mg and PABA 50mg per tablet</li></ul><h3>How to use</h3><p>Adults: take 1 tablet daily with a meal.</p><h3>Good to know</h3><p>Swallow the tablet whole. Contains 50mg of vitamin B6, a high amount. Don't combine it with other B6 supplements, and ask a doctor or pharmacist before taking it for a long time. Close the pack tightly after each use and store it in a cool, dry place below 25°C, protected from light.</p><p>Food supplement. Follow the directions on the pack. Keep out of reach of children. If you are pregnant, breastfeeding, taking medicine or have a health condition, speak to a doctor or pharmacist before use.</p><p><strong>These statements have not been evaluated by the National Agency for Food and Drug Administration and Control (NAFDAC). This product is not intended to diagnose, treat, cure or prevent any disease.</strong></p>",
+   "shortDescription": "<ul><li>Eight B vitamins in one tablet</li><li>Sustained release tablet</li><li>With choline and inositol</li><li>No animal-derived ingredients</li><li>60 tablets per pack, 60 days at 1 tablet a day</li></ul>",
+   "categoryCode": 1019559,
+   "weightKg": 0.1,
+   "price": 70850,
+   "stock": 12,
+   "images": [
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2541.main.jpg",
+    "https://raw.githubusercontent.com/piusekeneorji-code/product-pictures/main/pictures/2541.standard.2.jpg"
+   ],
+   "variation": "60 Tablets",
+   "attributes": {
+    "package_content": "1 x Vitamin B Complex Sustained Release, 60 Tablets"
+   }
+  }
+ ]
+}
